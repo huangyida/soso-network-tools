@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PublishAot>true</PublishAot>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <StripSymbols>true</StripSymbols>
+    <AssemblyName>SosoNetworkTools</AssemblyName>
+    <ApplicationIcon>SosoNetwork.ico</ApplicationIcon>
+    <Product>Soso’ Network Tools</Product>
+    <Description>Soso’ Network Tools - Windows 网络工具</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="payload.zip" LogicalName="payload.zip" />
+    <Content Include="SosoNetwork.ico" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
